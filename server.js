@@ -35,9 +35,12 @@ const quotes =
     "I ever tell you about the time my buddy Keith and I were on the top of a burning building and we had to fight our way down like five floors of zombies? Wait a second. I guess that was you guys. Aww, shit man, I can't wait to tell Keith about that one."
   ]
   
+  app.use((req, res, next) => {
   res.setHeader("Access-Control-Allow-Origin", "*");
-  app.use(express())
-  
+  res.setHeader("Access-Control-Allow-Methods", "GET, OPTIONS");
+  next();
+});
+
   app.get('/', (req, res) => {
     res.redirect('/quote')
   })
