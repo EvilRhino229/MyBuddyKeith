@@ -34,7 +34,8 @@ const quotes =
     "I ever tell you about the time my buddy Keith made sushi? Yeah, his mom took him to a sushi place for his birthday and he didn't want to go, but he turned out he LOVED it, man. But it's like 10 bucks a su-sho in one of them places, so Keith figures, 'Hey, how hard can it be to roll up some raw food in seaweed,' right? As it turns out, it's hard. Now, they say experience is the best teacher, and experience taught Keith that if you ever eat three pounds of raw chicken, it kills you. Now luckily, Keith's brain went into self-defense mode and started shutting organs down to head the chicken off at the pass, and the doctors were able to get 'em out before his heart stopped. But to this day, Keith has no sensation in his right foot, and he doesn't recognize his own brother Paul no more.",
     "I ever tell you about the time my buddy Keith and I were on the top of a burning building and we had to fight our way down like five floors of zombies? Wait a second. I guess that was you guys. Aww, shit man, I can't wait to tell Keith about that one."
   ]
-
+  
+  res.setHeader("Access-Control-Allow-Origin", "*");
   app.use(express())
   
   app.get('/', (req, res) => {
