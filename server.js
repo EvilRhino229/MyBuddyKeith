@@ -1,5 +1,5 @@
 const express = require('express')
-// const quotes = require('./quotes')
+const quotes = require('./quotes')
 const fs = require('fs')
 const app = express()
 const port = 3000;
